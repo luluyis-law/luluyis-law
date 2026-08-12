@@ -1,4 +1,12 @@
-## Hi there 👋
+## Hi there 👋 I am luluyis.law
+### Welcome to my github, where I'll be sharing my personal projects and learning experiences.
+
+# Below is my repositories.🍰
+-- [OTA](https://github.com/luluyis-law/OTA) 
+-- [嵌入式](https://github.com/luluyis-law/Embedded)
+
+
+
 
 <!--
 **luluyis-law/luluyis-law** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
